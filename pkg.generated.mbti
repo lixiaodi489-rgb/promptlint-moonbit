@@ -1,0 +1,48 @@
+// Generated file, DON'T EDIT IT
+package "lixiaodi489-rgb/promptlint"
+
+import {
+  "moonbitlang/core/debug",
+}
+
+// Values
+pub fn analyze(String) -> Report
+
+pub fn brackets_balanced(String) -> Bool
+
+pub fn contains_ci(String, String) -> Bool
+
+pub fn format_report(Report) -> String
+
+// Errors
+
+// Types and methods
+#derive(@debug.Debug)
+pub(all) struct Issue {
+  severity : Severity
+  code : String
+  message : String
+}
+
+#derive(@debug.Debug)
+pub(all) struct Report {
+  score : Int32
+  grade : String
+  char_count : Int32
+  token_count : Int32
+  line_count : Int32
+  present_sections : Array[String]
+  missing_sections : Array[String]
+  issues : Array[Issue]
+}
+
+#derive(Eq, @debug.Debug)
+pub enum Severity {
+  Info
+  Warning
+  Error
+}
+
+// Type aliases
+
+// Traits
