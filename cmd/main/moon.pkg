@@ -1,0 +1,6 @@
+import {
+  "lixiaodi489-rgb/promptlint",
+  "moonbitlang/core/env",
+}
+
+pkgtype(kind: "executable")
